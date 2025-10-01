@@ -13,3 +13,8 @@ def register(request):
     else:
         form = UserCreationForm()
     return render(request, 'accounts/register.html', {'form': form})
+
+@login_required
+
+def home(request):
+    return render(request, 'accounts/home.html')
